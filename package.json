@@ -1,18 +1,13 @@
 {
-  "name": " ",
+  "name": "Propesok",
   "version": "0.0.1",
-  "description": "",
-  "keywords": "",
-  "license": "",
-  "author": "",
+  "description": "commertial services and delivery",
+  "author": "Uniworker Studio",
   "scripts": {
-    "build": "parcel build index.html",
-    "dev": "parcel index.html --open",
-    "start": "npm run build && npm run dev",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tailwindcss -i ./css/input.css -o ./css/style.css --watch=always"
   },
   "devDependencies": {
-    "parcel-bundler": "^1.12.4",
+    "@tailwindcss/cli": "^4.3.3",
     "tailwindcss": "^4.3.3"
   }
 }
